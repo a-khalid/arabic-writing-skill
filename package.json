@@ -1,6 +1,6 @@
 {
   "name": "arabic-writing-skill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Arabic proofreading and rhetoric skill for AI agents (Agent Skills / SKILL.md) — مدقق لغوي عربي",
   "license": "MIT",
   "bin": {

@@ -1,6 +1,6 @@
 {
   "name": "arabic-writing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "مدقق لغوي عربي: تصحيح الإملاء والنحو والترقيم، ومراجعة التركيب، والصياغة البلاغية",
   "license": "MIT",
   "keywords": [
