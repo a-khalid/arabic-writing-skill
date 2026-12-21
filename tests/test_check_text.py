@@ -40,12 +40,14 @@ class CheckTextTest(unittest.TestCase):
         self.assertClean("وجدا الكتاب.")
 
     def test_alghayr_as_noun_not_flagged(self):
-        for text in ("حقوق الغير", "حقوق الغير.", "حقوق الغير في القانون"):
+        for text in ("حقوق الغير", "حقوق الغير.", "حقوق الغير في القانون", "حقوق الغير والمجتمع"):
             with self.subTest(text=text):
                 self.assertClean(text)
 
     def test_alghayr_before_adjective(self):
-        self.assertFlagged("هذا الأمر الغير مقبول.", "الغير", kind="الأفصح")
+        for text in ("هذا الأمر الغير مقبول.", "الكلام الغير واضح."):
+            with self.subTest(text=text):
+                self.assertFlagged(text, "الغير", kind="الأفصح")
 
     def test_missing_space_after_period_and_colon(self):
         self.assertFlagged("انتهى الاجتماع.بدأ العمل.", ".", ADD_SPACE, "ترقيم")
